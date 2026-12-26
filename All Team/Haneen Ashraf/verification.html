@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Verification - Growance</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Wix+Madefor+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../Lojain%20Mohamed/CSS/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="container">
+    <h1>Academic verification</h1>
+    <p class="badge" id="status"></p>
+    <form id="verifyForm" class="narrow" novalidate>
+      <section class="card">
+        <h2>1. University ID card</h2>
+        <label for="idCard">Upload a recent ID card (image)</label>
+        <input type="file" id="idCard" accept="image/*">
+      </section>
+      <section class="card">
+        <h2>2. University email</h2>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="name@university.edu.eg">
+        <button type="button" class="btn outline" id="sendBtn">Send code</button>
+        <label for="code">Code</label>
+        <input type="text" id="code" inputmode="numeric" maxlength="4">
+      </section>
+      <p id="message" class="message" aria-live="polite"></p>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </main>
+  <script src="../../Mohamed%20Gomaa/JAVASCRIPT/script.js"></script>
+</body>
+</html>

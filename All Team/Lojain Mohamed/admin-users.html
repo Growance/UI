@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Users - Growance</title>
+  <link rel="stylesheet" href="../../Lojain%20Mohamed/CSS/style.css">
+</head>
+<body class="premium intro" data-page="admin-users" data-role="admin">
+  <header class="site-header" id="header"></header>
+
+  <main class="container page">
+    <div class="page-head">
+      <div>
+        <h1>Users</h1>
+        <p>Search accounts, then suspend or activate them.</p>
+      </div>
+      <img class="art" src="images/admin-users.webp" alt="">
+      <div class="lead" id="lead"></div>
+    </div>
+    <div class="filters three" id="filters">
+      <input type="search" data-filter="search" placeholder="Search by name or email" aria-label="Search by name or email">
+      <select data-filter="role" aria-label="Role">
+        <option value="">All roles</option>
+        <option value="learner">Learner</option>
+        <option value="company">Company</option>
+        <option value="university">University</option>
+        <option value="instructor">Instructor</option>
+        <option value="admin">Platform admin</option>
+      </select>
+      <select data-filter="status" aria-label="Status">
+        <option value="">Any status</option>
+        <option value="active">Active</option>
+        <option value="suspended">Suspended</option>
+      </select>
+    </div>
+    <section class="card" id="users"></section>
+  </main>
+
+  <footer class="site-footer" id="footer"></footer>
+  <script src="../../Mohamed%20Gomaa/JAVASCRIPT/script.js"></script>
+</body>
+</html>
